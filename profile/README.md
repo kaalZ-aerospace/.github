@@ -14,7 +14,7 @@ Today those answers live in spreadsheets, scripts and screenshots. We are buildi
 | :--- | :--- | :--- |
 | **FlightZen** | Spacecraft packet dictionaries as code. Lint, diff and explain CCSDS packets in your terminal, in CI or in the browser. Rust · CLI · WASM | Open source · Apache-2.0 · launching soon |
 | **MissionTwin** | Ground truth for spacecraft data. Every packet decoded, replayable to the millisecond, every command checked before it leaves the ground. Self-hosted, runs offline | In the workshop |
-| ████████ | in the workshop | |
+| ████████ | in the workshop | — |
 
 ## 🧭 Where we're headed
 
@@ -31,3 +31,5 @@ Today those answers live in spreadsheets, scripts and screenshots. We are buildi
 India-built · Bus-agnostic · Your data stays on your machines · Pune, UTC+05:30, we think in Zulu
 
 A [People of Product™](https://github.com/peopleofproduct) venture.
+
+Find us: [LinkedIn](https://www.linkedin.com/company/kaalz-aerospace) · [X](https://x.com/kaalZ_aerospace) · [Instagram](https://www.instagram.com/kaalz_aerospace)
