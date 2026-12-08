@@ -13,7 +13,7 @@ Today those answers live in spreadsheets, scripts and screenshots. We are buildi
 | Product | What it does | Status |
 | :--- | :--- | :--- |
 | **FlightZen** | Spacecraft packet dictionaries as code. Lint, diff and explain CCSDS packets in your terminal, in CI or in the browser. Rust · CLI · WASM | Open source · Apache-2.0 · launching soon |
-| **kaalZ MissionTwin** | Ground truth for spacecraft data. Every packet decoded, replayable to the millisecond, every command checked before it leaves the ground. Self-hosted, runs offline | In the workshop |
+| **MissionTwin** | Ground truth for spacecraft data. Every packet decoded, replayable to the millisecond, every command checked before it leaves the ground. Self-hosted, runs offline | In the workshop |
 | ████████ | in the workshop | |
 
 ## 🧭 Where we're headed
