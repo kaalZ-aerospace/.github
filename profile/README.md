@@ -4,32 +4,37 @@
   <img alt="kaalZ aerospace: Commanding Time & Telemetry Across Orbit" src="banner-dark.png">
 </picture>
 
-**kaalZ aerospace** is building the time and trust layer of the orbital economy, so every spacecraft knows what it said, when it said it, and what's safe to send.
+**kaalZ aerospace** is building the time and trust layer for humanity's journey beyond Earth.
 
-Today those answers live in spreadsheets, scripts and screenshots. We are building the neutral system every operator can rely on for all three.
+Every great leap in exploration began with the same two questions: *what time is it, and can we trust it?* Ships crossed oceans once they could keep time at sea. Aviation connected the world once every cockpit agreed on one clock. Space is next.
 
-## 🛰️ What we build
+## 🕰️ The name
 
-| Product | What it does | Status |
-| :--- | :--- | :--- |
-| **FlightZen** | Spacecraft packet dictionaries as code. Lint, diff and explain CCSDS packets in your terminal, in CI or in the browser. Rust · CLI · WASM | Open source · Apache-2.0 · launching soon |
-| **MissionTwin** | Ground truth for spacecraft data. Every packet decoded, replayable to the millisecond, every command checked before it leaves the ground. Self-hosted, runs offline | In the workshop |
-| ████████ | in the workshop | — |
+| | |
+| :--- | :--- |
+| **kaal** | Sanskrit for *time* |
+| **Z** | Zulu, the one clock every flight in the world shares |
+
+Together: **Zulu for the solar system.**
 
 ## 🧭 Where we're headed
 
-| Stage | What it means |
+| Horizon | What it means |
 | :--- | :--- |
-| **Ground truth** | Every packet decoded, replayable and verifiable |
-| **Onboard trust** | The same guarantees running on the spacecraft |
-| **Time in orbit** | Timing-and-trust services for constellations and, one day, cislunar space |
+| **Ground** | Trustworthy foundations for the teams who build and fly spacecraft |
+| **Orbit** | The same trust, carried onboard and between spacecraft |
+| **Beyond** | A shared sense of time from Earth to the Moon, and further |
 
-**The name:** *kaal* is Sanskrit for time; **Z** is Zulu, the reference clock of flight operations.
+We start where every flight starts: on the ground, with the basics done right.
+
+## 🛠️ How we build
+
+- **In the open.** Our first release for the industry is on its way, as open source.
+- **Calm and precise.** Evidence first, no hype.
+- **Made in India, built for everyone.** Space should be reachable by more people, more safely and more affordably.
 
 ---
 
-India-built · Bus-agnostic · Your data stays on your machines · Pune, UTC+05:30, we think in Zulu
-
-A [People of Product™](https://github.com/peopleofproduct) venture.
+A [People of Product™](https://github.com/peopleofproduct) venture · Pune, UTC+05:30, we think in Zulu
 
 Find us: [LinkedIn](https://www.linkedin.com/company/kaalz-aerospace) · [X](https://x.com/kaalZ_aerospace) · [Instagram](https://www.instagram.com/kaalz_aerospace)
